@@ -1,6 +1,6 @@
 # ∫ Cálculo Integral Studio
 
-Tutor interactivo de cálculo integral potenciado por IA (Claude). Cubre integrales indefinidas, definidas, métodos de integración, problemas de valor inicial, optimización y aplicaciones de costos.
+Tutor interactivo de cálculo integral potenciado por IA (Claude). Cubre integrales indefinidas, definidas, métodos de integración, problemas de valor inicial, optimización y aplicaciones de costos. Abre https://calculo-integral-studio.netlify.app/ para visualizar el aplicativo conectado a un entorno de netlify.
 
 ---
 
